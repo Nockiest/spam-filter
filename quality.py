@@ -2,7 +2,6 @@ import os
 from utils import *
 from confmat import *
 
-
 SPAM_TAG = "SPAM"
 HAM_TAG = "OK"
 
@@ -17,6 +16,9 @@ def compute_quality_for_corpus(corpus_dir):
     fp=values["fp"]
     tn=values["tn"]
     fn=values["fn"]
+    return quality_score(tp, tn, fp, fn)
+
+def quality_score(tp, tn, fp, fn):
     return (tp+tn)/(tp+10*fp+tn+fn)
 
 if __name__ == "__main__":

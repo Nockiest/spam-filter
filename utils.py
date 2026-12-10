@@ -14,7 +14,7 @@ def read_classification_from_file(filename: str):
 
 def build_path(relative_dir,cur_dir=__file__):
     base_dir = os.path.dirname(os.path.abspath(cur_dir))
-    self.train_email_dir_path = os.path.join(base_dir, relative_dir)
+    return os.path.join(base_dir, relative_dir)
 
 if __name__ == "__main__":
     base_dir = os.path.dirname(os.path.abspath(__file__))

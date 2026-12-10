@@ -50,3 +50,4 @@ if __name__ == "__main__":
             filter.test(corpus_dir)
             q = compute_quality_for_corpus(corpus_dir)
             print(f"{corpus_dir}  {filter_cls.__name__:15} quality = {q:.3f}")
+            #
